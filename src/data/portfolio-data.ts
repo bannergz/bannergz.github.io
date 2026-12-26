@@ -6,7 +6,7 @@ export const portfolioData: PortfolioData = {
   tagline:
     "I architect fintech platforms for millions of users — and build the developer platforms and AI workflows engineering teams run on.",
   summary:
-    "Systems Engineer with over 8 years architecting high-traffic financial platforms, now building the developer platforms and AI workflows that engineering teams run on. Principal Engineer at YaVendio, working across a polyglot fleet of Rust, TypeScript, and Python services. Previously Technical Lead at Yape, where I led the design of microservices and event-driven systems serving millions of users within the BCP financial ecosystem. I work where distributed-systems rigor meets agentic AI: spec-driven development, multi-agent workflows, and platforms that make teams measurably faster.",
+    "Systems Engineer with over 7 years architecting high-traffic financial platforms, now building the developer platforms and AI workflows that engineering teams run on. Principal Engineer at YaVendio, working across a polyglot fleet of Rust, TypeScript, and Python services. Previously Technical Lead at Yape, where I led the design of microservices and event-driven systems serving millions of users within the BCP financial ecosystem. I work where distributed-systems rigor meets agentic AI: spec-driven development, multi-agent workflows, and platforms that make teams measurably faster.",
   contact: {
     email: "bannergz1999@gmail.com",
     phone: "+51 994 486 755",
@@ -146,7 +146,7 @@ export const portfolioData: PortfolioData = {
         "Designed an authenticated architecture-documentation platform with C4 modeling, validated in CI on every change.",
         "Authored the organization’s Rust microservice scaffold — hexagonal architecture, persistence, observability bootstrap, and container-based integration testing — adopted as the fleet standard.",
         "Introduced continuous performance benchmarking across three production services and codified it as an organization-wide engineering standard.",
-        "Contributor to and power user of the internal agentic AI harness — skills, subagents, and safety hooks for Claude-based workflows — rolled out to all 19 people in the company; merged PRs per month grew from under 400 to over 3,100 (8x) between January and August 2026.",
+        "Contributor to and power user of the internal agentic AI harness — skills, subagents, and safety hooks for Claude-based workflows — rolled out to all 19 people in the company; helped drive merged PRs per month, excluding bots, from about 1,000 to 4,700 (4.5x) between June and November 2026.",
         "Created ya-architecture-design, a Claude Code skill that declares a change’s architecture level before any code exists and applies the coupling ladder and the ten questions from my public software architecture atlas.",
         "Daily delivery across a polyglot fleet of Rust, TypeScript, and Python services, spanning backend, frontend, and infrastructure.",
       ],
@@ -213,9 +213,9 @@ export const portfolioData: PortfolioData = {
         "First load of Yape’s promotions landing (1,000+ promotions with per-segment rules): Algolia search instead of a single Redis key, CDN-served images, lazy-loaded WebView.",
     },
     {
-      metric: "0.24%",
+      metric: "0.19%",
       description:
-        "Revert rate on merged PRs at YaVendio, down from 1.0%, while monthly merges grew 8x (Jan–Jun vs Jul–Oct 2026).",
+        "Revert rate on merged PRs at YaVendio, down from 0.36%, as monthly merges grew (Jul–Aug vs Sep–Nov 2026).",
     },
     {
       metric: "19+",

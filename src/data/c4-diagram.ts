@@ -61,7 +61,7 @@ export interface Work {
 /** Level 3 and the work index are the same list: hovering one lights the other. */
 export const WORK: Work[] = [
   // Contributor, not author: see the harness invariant in portfolio-data.test.ts.
-  { key: "harness", title: "Agentic AI harness", meta: "Contributor · 2026", tag: "[Contributor, power user]", lines: ["<400 → 3,100+ merged", "PRs a month, rolled out", "to all 19 staff"] },
+  { key: "harness", title: "Agentic AI harness", meta: "Contributor · 2026", tag: "[Contributor, power user]", lines: ["~1,000 → 4,700 merged", "PRs a month, rolled out", "to all 19 staff"] },
   { key: "portal", title: "Developer portal", meta: "Platform · 2026", tag: "[Self-updating, SSO]", lines: ["60+ services, docs", "health scored"] },
   { key: "rust", title: "Rust service scaffold", meta: "Architecture · 2026", tag: "[Hexagonal, observability]", lines: ["Adopted as the fleet", "standard"] },
   { key: "c4", title: "C4 docs platform", meta: "Architecture · 2026", tag: "[Authenticated, CI-validated]", lines: ["Architecture that cannot", "drift from the code"] },
